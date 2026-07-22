@@ -1,0 +1,4 @@
+daily_ingest_job:
+  cron: "0 10 * * *"
+  class: "DailyIngestJob"
+  queue: default

@@ -1,0 +1,5 @@
+league,split,year,teamname,playername,position,gameid,side,result,gamelength,bestof,game,date,patch,champion,kills,deaths,assists,total cs
+LCS,Spring,2026,C9,Fudge,top,LCS_12345,blue,1,30.5,3,1,2026-05-01,16.01,Gnar,3,1,5,250
+LCS,Spring,2026,C9,Blaber,jng,LCS_12345,blue,1,30.5,3,1,2026-05-01,16.01,Lee Sin,2,2,8,180
+LCS,Spring,2026,TL,Summit,top,LCS_12345,red,0,30.5,3,1,2026-05-01,16.01,Jax,1,4,2,220
+LCS,Spring,2026,TL,Pyosik,jungle,LCS_12345,red,0,30.5,3,1,2026-05-01,16.01,Sejuani,0,2,2,160

@@ -1,0 +1,12 @@
+Inkshadow Ingestion Error Alert
+==============================
+
+An error occurred during the daily Oracle's Elixir match data ingestion process.
+
+Failed Step: <%= @step %>
+Error Message: <%= @error_message %>
+<% if @file_name %>Source File Name: <%= @file_name %><% end %>
+<% if @file_id %>Source File ID: <%= @file_id %><% end %>
+Timestamp: <%= @timestamp %>
+
+This is an automated notification. Please do not reply.
